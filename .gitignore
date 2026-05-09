@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+
+fronts/
+back.png
+*.pdf
